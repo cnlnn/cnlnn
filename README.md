@@ -18,7 +18,7 @@
 
 ### Security & analysis
 
-- **[DroidASC MCP](https://github.com/cnlnn/asc-mcp)** `Rust`  
+- **[asc-mcp](https://github.com/cnlnn/asc-mcp)** `Rust`  
   本地 APK、DEX、JAR、AAR 文件分析，提供 MCP 与命令行接口。
 - **[wxapplet-inspector](https://github.com/cnlnn/wxapplet-inspector)** `Rust`  
   跨平台微信小程序缓存分析与本地处理工具。
